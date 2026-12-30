@@ -11,7 +11,7 @@ export default function Contact() {
 
     emailjs
       .sendForm(
-        "service_yudczpe",
+        "service_yzuazja",
         "template_bwdyc9m",
         form.current,
         "KlpUdPGd54EdriAzj"
